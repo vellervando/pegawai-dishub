@@ -1,0 +1,140 @@
+/* =========================================
+   ARSIP PEGAWAI STYLES
+   ========================================= */
+
+.arsip-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.arsip-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-back-aktif {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background-color: #16263e;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-back-aktif:hover {
+  background-color: #22385a;
+}
+
+.btn-arsip-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-arsip-nav:hover {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.badge-arsip-count {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-alasan-arsip {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  font-size: 11.5px;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.btn-restore-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 7px;
+  border: 1px solid #a7f3d0;
+  background-color: #ecfdf5;
+  color: #065f46;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 4px;
+  transition: background-color 0.15s ease;
+}
+
+.btn-restore-row:hover {
+  background-color: #d1fae5;
+}
+
+.btn-archive-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #fde68a;
+  background-color: #fffbeb;
+  color: #92400e;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-archive-row:hover {
+  background-color: #fef3c7;
+}
+
+.arsip-empty-cell {
+  text-align: center;
+  padding: 36px;
+  color: #64748b;
+}
+
+.arsip-select-alasan {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  margin-top: 6px;
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.hidden-form {
+  display: none;
+}

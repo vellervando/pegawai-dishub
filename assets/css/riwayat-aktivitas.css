@@ -1,0 +1,347 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6f9;
+  color: #13253e;
+}
+
+.main-content {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 32px 40px 64px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #13253e;
+  letter-spacing: -0.02em;
+}
+
+.activity-period-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -8px 0 24px;
+}
+
+.activity-period-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 7px 14px;
+  border: 1px solid #d8dde6;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.activity-period-btn:hover {
+  border-color: #94a3b8;
+  color: #13253e;
+}
+
+.activity-period-btn.is-active {
+  border-color: #13253e;
+  background: #13253e;
+  color: #ffffff;
+}
+
+.activity-period-count {
+  margin-left: auto;
+  color: #64748b;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+/* ================= TIMELINE LAYOUT ================= */
+.timeline-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-group-row,
+.timeline-item {
+  display: grid;
+  grid-template-columns: 74px 42px 1fr;
+  align-items: center;
+}
+
+.timeline-group-row {
+  padding: 14px 0 10px;
+}
+
+.timeline-group:first-child .timeline-group-row {
+  padding-top: 0;
+}
+
+.timeline-group-title {
+  font-size: 19px;
+  font-weight: 500;
+  color: #13253e;
+}
+
+/* Kolom Waktu (Kiri) */
+.timeline-time-col {
+  text-align: right;
+  padding-right: 8px;
+}
+
+.timeline-time {
+  font-size: 16px;
+  font-weight: 500;
+  color: #64748b;
+  transition: color 0.2s ease, font-weight 0.2s ease;
+}
+
+.timeline-item.is-active .timeline-time,
+.timeline-item:hover .timeline-time {
+  color: #13253e;
+  font-weight: 600;
+}
+
+/* Garis Vertikal & Titik Timeline */
+.timeline-axis-col {
+  position: relative;
+  height: 100%;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline-axis-col::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  background-color: #d6d9df;
+}
+
+.timeline-item {
+  padding: 9px 0;
+}
+
+.timeline-dot {
+  position: relative;
+  z-index: 2;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #d6d9df;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.timeline-item.is-active .timeline-dot,
+.timeline-item:hover .timeline-dot {
+  background-color: #13253e;
+  transform: scale(1.08);
+}
+
+/* ================= KARTU AKTIVITAS ================= */
+.timeline-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 26px;
+  background-color: #ffffff;
+  border: 1px solid #d8dde6;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-card:hover {
+  border-color: #13253e;
+  box-shadow: 0 6px 16px rgba(19, 37, 62, 0.08);
+}
+
+.timeline-card-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #13253e;
+  margin-bottom: 3px;
+}
+
+.timeline-card-desc {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #334155;
+}
+
+.timeline-detail-btn {
+  border: none;
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1e293b;
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+/* State Aktif / Terbaru (Navy Gelap seperti desain) */
+.timeline-item.is-active .timeline-card {
+  background-color: #13253e;
+  border-color: #13253e;
+  box-shadow: 0 8px 20px rgba(19, 37, 62, 0.16);
+}
+
+.timeline-item.is-active .timeline-card-title {
+  color: #ffffff;
+}
+
+.timeline-item.is-active .timeline-card-desc {
+  color: #e2e8f0;
+}
+
+.timeline-item.is-active .timeline-detail-btn {
+  color: #ffffff;
+}
+
+/* State Kosong */
+.empty-log-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 36px 24px;
+  text-align: center;
+}
+
+.empty-log-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #13253e;
+  margin-bottom: 6px;
+}
+
+.empty-log-desc {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* ================= MODAL DETAIL AKTIVITAS ================= */
+.log-modal-popup {
+  font-family: 'Poppins', sans-serif !important;
+  width: 440px !important;
+  max-width: 92vw !important;
+  padding: 26px 24px 22px !important;
+  border-radius: 18px !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.log-modal-badge {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 12px;
+  border-radius: 12px;
+  background-color: #eef2f7;
+  color: #13253e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.log-modal-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #13253e;
+  margin-bottom: 4px;
+}
+
+.log-modal-desc {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.log-modal-box {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.log-modal-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 12.5px;
+}
+
+.log-modal-row span:first-child {
+  color: #64748b;
+}
+
+.log-modal-row span:last-child {
+  color: #13253e;
+  font-weight: 600;
+  text-align: right;
+}
+
+.log-modal-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #13253e;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.log-modal-btn:hover {
+  background-color: #1d3659;
+}
+
+@media (max-width: 640px) {
+  .main-content {
+    padding: 22px 16px 48px;
+  }
+
+  .timeline-group-row,
+  .timeline-item {
+    grid-template-columns: 54px 28px 1fr;
+  }
+
+  .timeline-time {
+    font-size: 13px;
+  }
+
+  .timeline-card {
+    padding: 14px 16px;
+  }
+}

@@ -1,0 +1,174 @@
+:root {
+  --bg-page: #f5f7fb;
+  --card-bg: #ffffff;
+  --border-card: #e4e9f2;
+  --text-navy: #16263e;
+  --text-muted: #526077;
+  --shadow-card: 0 4px 18px rgba(22, 38, 62, 0.035);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-navy);
+}
+
+.dashboard-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 28px 36px 40px;
+}
+
+/* Header Judul Halaman */
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text-navy);
+  letter-spacing: -0.02em;
+}
+
+.page-header p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Grid Utama 2 Kolom */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.right-column {
+  display: flex;
+}
+
+/* Styling Card */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-card);
+  border-radius: 18px;
+  padding: 24px 26px;
+  box-shadow: var(--shadow-card);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--text-navy);
+  letter-spacing: -0.01em;
+}
+
+.card-icon {
+  font-size: 23px;
+  color: var(--text-navy);
+}
+
+/* Card 1: Total Pegawai */
+.card-total {
+  padding-bottom: 28px;
+}
+
+.total-stat-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 14px;
+  padding-left: 14px;
+}
+
+.stat-number {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text-navy);
+  letter-spacing: -0.03em;
+}
+
+.stat-unit {
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* Card 2: Unit Kerja */
+.card-unit {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.unit-chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  margin-top: 6px;
+}
+
+/* Card 3: Pangkat/Golongan */
+.card-pangkat {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 30px;
+}
+
+.card-pangkat .card-header h3 {
+  font-size: 24px;
+}
+
+.pangkat-chart-wrapper {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  min-height: 390px;
+  margin-top: 10px;
+}
+
+/* Responsif Tablet & Mobile */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pangkat-chart-wrapper {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 20px 16px 32px;
+  }
+
+  .stat-number {
+    font-size: 42px;
+  }
+}
